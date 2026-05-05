@@ -1,0 +1,83 @@
+.hidden {
+  display: none;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #8ac1ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: white;
+}
+
+#quiz-container,
+#score-container {
+  background-color: #6f6f7f;
+  padding: 30px;
+  border-radius: 12px;
+  width: 500px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+#question-container {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+#options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  display: block;
+  margin: 1px auto;
+  padding: 18px;
+  border: none;
+  border-radius: 23px;
+  background-color: #8ac1ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+  width: 70%;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #0080ff;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+#next-button,
+#restart-button {
+  background-color: #0080ff;
+  margin-top: 20px;
+  width: 50%;
+  border: 1px solid white;
+}
+
+.hidden {
+  display: none;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
